@@ -103,6 +103,7 @@ Sources consulted:
 information from listed certifiers and may be out of date or incomplete.
 Always verify independently (read the label yourself, contact the
 manufacturer, or consult a trusted scholar/certifier) before consuming.
+Use your own best judgement — this tool is an aid, not a ruling.
 ```
 
 The disclaimer is mandatory on **every** response. Never omit it, never shorten it, regardless of how confident the verdict is.

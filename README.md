@@ -1,18 +1,29 @@
-# Halal Checker — Claude Code Skill
+# Halal Checker — Claude Skill
 
-A Claude Code skill that evaluates food products for halal compliance and returns a verdict on a 5-point scale.
+A Claude skill that evaluates food products for halal compliance and returns a verdict on a 5-point scale.
+
+> **Disclaimer:** This is a personal project and is not affiliated with or endorsed by any halal certification authority. It does not certify anything as halal. AI responses are based on publicly available information and may be incomplete or out of date — always read the label yourself, consult the manufacturer, or seek guidance from a trusted scholar or certifier. Use your own best judgement based on the skill's response.
 
 ## What is this?
 
-This is a **Claude Code skill** — a packaged set of instructions and reference files that runs inside Claude Code. It is not a software application: there is no build step, no runtime, and no tests to run. You give it a product image or ingredient list; it analyzes the ingredients and certifications and returns a structured halal verdict.
+This is a **Claude skill** — a packaged set of instructions and reference files that runs inside Claude. It works in **Claude web (claude.ai)** as well as Claude Code. You give it a product image or ingredient list; it analyzes the ingredients and certifications and returns a structured halal verdict.
 
-## How to Use
+## How to Install (Claude Web)
+
+1. Go to [claude.ai](https://claude.ai) and open **Customize → Skills**.
+2. Click **+**, then **+ Create skill**, then **Upload a skill**.
+3. Upload `halal-checker.skill` (the `.skill` file is a standard ZIP).
+4. The skill will appear in your Skills list — toggle it on.
+
+Then start a conversation, share a photo of a product label or paste an ingredient list, and ask "Is this halal?" Claude will invoke the skill automatically.
+
+> **Note:** "Code execution and file creation" must be enabled in your Claude settings for skills to work.
+
+## How to Install (Claude Code)
 
 1. Install [Claude Code](https://claude.ai/code) (CLI or desktop app).
 2. Install the skill by pointing Claude Code to `halal-checker.skill`.
 3. Send a message with a photo of a product label, a pasted ingredient list, or both, and ask "Is this halal?"
-
-Claude Code will invoke the skill automatically whenever you share a food product image or ask about halal permissibility.
 
 ## How It Works
 
@@ -39,50 +50,8 @@ The skill runs a strict waterfall — it stops at the first conclusive step:
 - Logos are **not proof** — always verified against the certifier's live directory.
 - Uncertified meat defaults to **Verdict 4**, not Verdict 3.
 - **Strict alcohol position**: trace ethanol in flavor carriers is ruled haram. The skill does not branch by school of thought.
-- A mandatory disclaimer appears on **every** response, verbatim.
 
-## Repo Layout
 
-```
-halal-checker/              — skill source (what gets packaged)
-  SKILL.md                  — decision procedure, output format, guardrails
-  references/
-    authorities-us-ca.md    — whitelisted certifier domains
-    ingredient-quick-ref.md — fast-path halal/haram verdicts
-    scale.md                — 5-point verdict scale definition
-  evals/
-    evals.json              — 6 evaluation scenarios
-    sample_inputs/          — product images used by evals
-
-halal-checker.skill         — packaged skill (ZIP, the distributable)
-iteration-1/                — manual eval run outputs (with/without skill)
-```
-
-## Evals
-
-Six scenarios are defined in `halal-checker/evals/evals.json`, covering certified products, explicit haram ingredients, ambiguous ingredients, unwhitelisted cert marks, brand-only queries, and blurry images. Sample product images are in `evals/sample_inputs/`. Run them manually by invoking the skill with each prompt and image and comparing the response against the `expected_output`. The `iteration-1/` folder has reference with-skill vs without-skill comparisons.
-
-## Packaging the .skill File
-
-> Do **not** use `Compress-Archive` — it writes Windows backslashes, which the skill loader rejects. Use the .NET API directly:
-
-```powershell
-Add-Type -Assembly System.IO.Compression.FileSystem
-$zip = [System.IO.Compression.ZipFile]::Open("halal-checker.skill", 'Create')
-$base = "$PWD\halal-checker"
-@(
-    "SKILL.md",
-    "references\authorities-us-ca.md",
-    "references\ingredient-quick-ref.md",
-    "references\scale.md"
-) | ForEach-Object {
-    $entry = "halal-checker/" + $_.Replace("\", "/")
-    [System.IO.Compression.ZipFileExtensions]::CreateEntryFromFile($zip, "$base\$_", $entry, 'Optimal') | Out-Null
-}
-$zip.Dispose()
-```
-
-Include only `SKILL.md` and `references/` — do not include `evals/` or `sample_inputs/`.
 
 ## License
 
