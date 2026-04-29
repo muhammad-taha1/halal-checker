@@ -1,0 +1,31 @@
+Verdict: 3 / Mashbooh (uncertain)
+Reason: Only a brand name was provided with no ingredient list or product image — the actual ingredients and any halal certification mark cannot be verified, and live certifier directory lookups could not be completed.
+
+Ingredients reviewed:
+- (No ingredient list available): Unresolved — This is a brand-only query. Without seeing the actual label of a specific Oreo SKU, no ingredient-level analysis is possible. Oreo cookies typically contain enriched flour, sugar, palm and/or canola oil, cocoa, high fructose corn syrup, leavening agents, cornstarch, salt, soy lecithin, vanillin (artificial flavor), and chocolate. However, formulations vary by country, product line (e.g. Double Stuf, Birthday Cake, flavored varieties), and manufacturing date. Some variants may contain natural flavors, mono- and diglycerides, or other ambiguous ingredients. Without reading the label for the specific product in hand, these cannot be assessed.
+
+Certification: Unknown — No image was provided; no logo can be assessed. Attempted to verify Oreo/Nabisco/Mondelez against whitelisted certifier directories (IFANCA, AHF, HFCUSA) but live WebFetch lookups were unavailable at time of this response. No confirmed halal certification for Oreo products in the US/Canada has been established through this check.
+
+Sources consulted:
+- (None successfully fetched — WebFetch was unavailable; no certifier directory lookup could be completed)
+- quick-ref (ingredient-quick-ref.md) — consulted for general ingredient patterns but no specific SKU ingredient list was available to analyze
+
+---
+IMPORTANT NOTE ON BRAND-ONLY QUERIES:
+
+"Oreo" is a brand, not a single product. Mondelez International (which makes Oreo) manufactures dozens of Oreo variants across many countries. The halal status of one SKU does not apply to all SKUs:
+
+- Formulations differ by country (e.g., Oreos sold in some Muslim-majority countries may carry local halal certification, while US versions may not).
+- Some individual Oreo SKUs have historically carried halal certification marks in certain markets, but this cannot be confirmed or denied without seeing the specific product label and verifying against a current certifier directory.
+- Oreo products in the US/Canada are generally NOT listed as halal-certified by major North American certifiers (IFANCA, ISNA, HMA), but this cannot be verified here due to unavailable live lookups.
+
+TO GET A RELIABLE ANSWER:
+1. Find the specific Oreo product you want to buy.
+2. Check the packaging for a halal certification mark (Crescent-M, ISNA Halal, HMA, etc.).
+3. If a mark is present, verify the product is currently listed on that certifier's official directory.
+4. If no mark is present, read the full ingredient list and check each ambiguous ingredient.
+
+⚠️ Disclaimer: This is an automated check based on publicly available
+information from listed certifiers and may be out of date or incomplete.
+Always verify independently (read the label yourself, contact the
+manufacturer, or consult a trusted scholar/certifier) before consuming.

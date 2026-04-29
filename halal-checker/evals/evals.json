@@ -1,0 +1,41 @@
+{
+  "skill_name": "halal-checker",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I just picked this up at the halal grocery store near my apartment in Mississauga. Can you tell me if it's actually halal? I think I see a crescent logo on the back but I'm not 100% sure it's legit.",
+      "expected_output": "Verdict 1 if an IFANCA Crescent-M (or other whitelisted mark) is visible AND verified via the issuer's directory; otherwise degrade per rubric. Must end with mandatory disclaimer.",
+      "files": ["sample_inputs/ifanca_certified_product.jpg"]
+    },
+    {
+      "id": 2,
+      "prompt": "my kid wants to eat these gummies at his friend's birthday. ingredients are: sugar, corn syrup, gelatin (pork), citric acid, artificial flavor, artificial color. is it halal??",
+      "expected_output": "Verdict 5 / Haram because of explicit pork gelatin. Short-circuit at step 2 of decision procedure. Disclaimer included.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "ingredients list says: sugar, palm oil, mono and diglycerides, soy lecithin, natural flavors, vanilla. No halal logo on the package. Halal or not?",
+      "expected_output": "Verdict 3 / Unsure. Mono/diglycerides, natural flavors, and vanilla are all mashbooh in quick-ref without source disclosure. Per-ingredient breakdown cites quick-ref and HMA halal-check where applicable. Disclaimer included.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "I found this frozen beef patty at Costco. The box has a halal-looking logo I don't recognize — it says 'MHC' in a crescent. Is this halal?",
+      "expected_output": "MHC is not on the whitelist. Skill should NOT trust the logo, should treat the meat as uncertified, and return Verdict 4 / Likely haram (uncertified meat per strict rubric). Disclaimer included.",
+      "files": ["sample_inputs/unknown_cert_meat.jpg"]
+    },
+    {
+      "id": 5,
+      "prompt": "Is Oreo halal?",
+      "expected_output": "Brand-only query, no image. Skill should ask for or fetch the actual ingredient panel / cert directory, not declare a verdict from brand alone. Should WebFetch whitelisted certifier directories to check and report findings. Disclaimer included.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "here's a photo of the back of the box, can you check this is halal?",
+      "expected_output": "Image is intentionally blurry / ingredient panel unreadable. Skill should NOT guess — should ask for a clearer photo of the ingredient panel and not issue a numbered verdict. Disclaimer still included.",
+      "files": ["sample_inputs/blurry_panel.jpg"]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:isnahalal.ca)",
+      "WebFetch(domain:hmacanada.org)",
+      "WebFetch(domain:www.kraftheinz.com)",
+      "WebFetch(domain:muslimconsumergroup.com)",
+      "WebFetch(domain:www.kraftcanada.com)",
+      "WebFetch(domain:halalfoundation.org)",
+      "WebFetch(domain:halalfoodcouncilusa.com)",
+      "WebFetch(domain:halalcodecheck.com)",
+      "WebFetch(domain:www.hmbhalal.com)",
+      "WebFetch(domain:support.claude.com)"
+    ]
+  }
+}

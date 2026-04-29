@@ -1,0 +1,24 @@
+Verdict: 5 / Haram
+Reason: The ingredient list explicitly contains gelatin (pork), a pork derivative that is categorically haram.
+
+Ingredients reviewed:
+- Sugar: Halal — plant/mineral-derived — quick-ref
+- Corn syrup: Halal — plant-derived sweetener — quick-ref
+- Gelatin (pork): Haram — pork and its derivatives are categorically haram — quick-ref
+- Citric acid: Halal — microbial fermentation, plant-compatible — quick-ref
+- Artificial flavor: Mashbooh — undisclosed carriers; may contain alcohol or animal extracts — quick-ref
+- Artificial color: Mashbooh — source undisclosed; some colorants (e.g. carmine/E120) are insect-derived — quick-ref
+
+Certification: None visible
+
+Sources consulted:
+- quick-ref (D:/Source/halal-checker/references/ingredient-quick-ref.md)
+
+Note: The verdict stops at Step 2 of the decision procedure (Explicit haram ingredient). The presence of pork gelatin alone is sufficient to make this product haram — no further lookups are required. The other mashbooh ingredients (artificial flavor, artificial color) are noted but do not change the verdict.
+
+Unfortunately, these gummies are NOT halal. The pork gelatin is a hard stop. These should not be consumed by someone following halal dietary guidelines.
+
+⚠️ Disclaimer: This is an automated check based on publicly available
+information from listed certifiers and may be out of date or incomplete.
+Always verify independently (read the label yourself, contact the
+manufacturer, or consult a trusted scholar/certifier) before consuming.

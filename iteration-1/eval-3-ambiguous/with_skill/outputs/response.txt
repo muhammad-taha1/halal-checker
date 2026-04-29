@@ -1,0 +1,19 @@
+Verdict: 3 / Mashbooh (uncertain)
+Reason: Three ingredients — mono and diglycerides, natural flavors, and vanilla — are ambiguous in source (potentially animal-derived or alcohol-based) and cannot be confirmed halal without certification or manufacturer disclosure.
+
+Ingredients reviewed:
+- Sugar: Halal — plant/mineral; no concern — quick-ref
+- Palm oil: Halal — plant-derived oil; no concern — quick-ref
+- Mono and diglycerides: Mashbooh — E471; can be plant- or animal-sourced; label does not clarify — quick-ref
+- Soy lecithin: Halal — explicitly soy-derived; permissible — quick-ref
+- Natural flavors: Mashbooh — undisclosed base; may contain alcohol carriers or animal extracts — quick-ref
+- Vanilla: Mashbooh — listed as "vanilla" without qualification; vanilla extract is traditionally prepared with ethanol; plain "vanilla" on a label is ambiguous — quick-ref
+
+Certification: None visible — user confirmed no halal logo on the package.
+Sources consulted:
+- quick-ref (D:/Source/halal-checker/references/ingredient-quick-ref.md)
+
+⚠️ Disclaimer: This is an automated check based on publicly available
+information from listed certifiers and may be out of date or incomplete.
+Always verify independently (read the label yourself, contact the
+manufacturer, or consult a trusted scholar/certifier) before consuming.
